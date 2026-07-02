@@ -1,0 +1,49 @@
+<html>
+
+<head>
+    <link href="./index.css" rel="stylesheet" />
+</head>
+
+<body>
+    <form class="main" onsubmit="convert();">
+        <h1 id="heading">Temperature converter</h1>
+        <div class="sub-main">
+            <p class="sub-heading">Temperature:</p>
+            <input type="number" id="input" class="element">
+        </div>
+        <div class="sub-main">
+            <p class="sub-heading">From Unit:</p>
+            <select name="" id="from" class="element">
+                <option value="kelvin">Kelvin </option>
+                <option value="celsius">Celsius </option>
+                <option value="fahrenheit">Fahrenheit </option>
+            </select>
+        </div>
+        <div class="sub-main">
+            <p class="sub-heading">to Unit:</p>
+
+            <select name="" id="to" class="element">
+                <option value="celsius">Celsius </option>
+                <option value="kelvin">Kelvin </option>
+                <option value="fahrenheit">Fahrenheit </option>
+            </select>
+        </div>
+        <button class="element" type="submit">Convert</button>
+
+        <div class="result">
+            <h4>Result:</h6>
+            <h2 id="result"></h2>
+        </div>
+    </div>
+</body>
+
+<script src="./index.js"></script>
+
+</html>
+
+<!-- Celsius to Kelvin: K = C + 273.15
+Kelvin to Celsius: C = K - 273.15
+Fahrenheit to Celsius: C = (F-32) (5/9)
+Celsius to Fahrenheit: F = C(9/5) + 32
+Fahrenheit to Kelvin: K = (F-32) (5/9) + 273.15
+Kelvin to Fahrenheit: F = (K-273.15) (9/5) + 32 -->

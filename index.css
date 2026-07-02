@@ -1,0 +1,54 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+    font-family: sans-serif;
+}
+
+.main {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.main>.sub-main {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: left;
+    text-align: left;
+}
+
+.main .element {
+    margin: 0 0 10px 0;
+    height: 3em;
+    width: 18em;
+
+}
+
+button {
+    background-color: green;
+    border: none;
+    color: white;
+}
+
+.result {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: left;
+    background-color: beige;
+    width: 100%;
+    text-align: left;
+    padding: 0 0 0 20px;
+}
+
+.result h6 {
+    
+}
